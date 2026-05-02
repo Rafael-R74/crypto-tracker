@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crypto Tracker - Portfólio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="dashboard">
+        <header class="bento-item header-card">
+            <div class="title-area">
+                <i class="fa-brands fa-bitcoin"></i>
+                <h1>Crypto Tracker</h1>
+            </div>
+            <p>Mercado Global de Criptomoedas atualizado ao vivo</p>
+        </header>
+
+        <main class="crypto-grid" id="crypto-grid">
+            <!-- Loading State -->
+            <div class="loading-state">
+                <div class="spinner"></div>
+                <p>Sincronizando com a API CoinGecko...</p>
+            </div>
+        </main>
+        
+        <div id="error-message" class="error-msg hidden">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+            <p>Erro ao buscar dados. O limite de requisições pode ter sido atingido. Tente novamente em alguns minutos.</p>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
